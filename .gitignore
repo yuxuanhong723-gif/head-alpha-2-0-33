@@ -1,0 +1,21 @@
+# ---- added by publish script: junk / build outputs ----
+__pycache__/
+*.pyc
+.vs/
+node_modules/
+build/
+cmake-build-*/
+_ProjectScratch/
+*.backup/
+~$*
+*.tmp
+*.temp
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+logs/
+.env
+.env.*
+# ---- added by publish script: oversized / excluded items ----
+*.obj

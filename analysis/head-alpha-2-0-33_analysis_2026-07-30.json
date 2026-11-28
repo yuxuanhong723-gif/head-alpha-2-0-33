@@ -1,0 +1,2621 @@
+{
+  "project": "Robotic Head α2 / Head_α2.0.33",
+  "analysis_date": "2026-07-30",
+  "archive": {
+    "file": "D:\\codex\\projects\\head-alpha-2-0-33\\archive\\Head_2.0.33.zip",
+    "bytes": 96065833,
+    "sha256": "B0299188560504116F4B50A9DF35C5A7285E8A200BF6FD50E96E734FF7506B37",
+    "entry_count": 15,
+    "unpacked_file_bytes": 281204732,
+    "compressed_entry_bytes": 96062343,
+    "compression_ratio": 2.927
+  },
+  "inventory_summary": {
+    "file_count": 11,
+    "total_bytes": 281204732,
+    "by_extension": {
+      ".py": 5,
+      ".png": 1,
+      ".epro": 2,
+      ".stl": 1,
+      ".3mf": 1,
+      ".obj": 1
+    }
+  },
+  "code": {
+    "files": [
+      {
+        "file": "Brows.py",
+        "bytes": 2431,
+        "lines": 76,
+        "syntax": "通过",
+        "syntax_error": null,
+        "imports": [
+          "machine",
+          "servo",
+          "time"
+        ],
+        "pins": [
+          {
+            "name": "led",
+            "gpio": 25,
+            "direction": "OUT",
+            "pull": null
+          },
+          {
+            "name": "mode",
+            "gpio": 1,
+            "direction": "IN",
+            "pull": "PULL_UP"
+          },
+          {
+            "name": "SDA",
+            "gpio": 16,
+            "direction": "IN",
+            "pull": null
+          },
+          {
+            "name": "SCL",
+            "gpio": 17,
+            "direction": "IN",
+            "pull": null
+          }
+        ],
+        "servos": [
+          {
+            "name": "LO",
+            "gpio": 8,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "LI",
+            "gpio": 9,
+            "limits": [
+              100.0,
+              80.0
+            ]
+          },
+          {
+            "name": "RI",
+            "gpio": 13,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "RO",
+            "gpio": 12,
+            "limits": [
+              100.0,
+              80.0
+            ]
+          }
+        ],
+        "commands": []
+      },
+      {
+        "file": "eyes.py",
+        "bytes": 6008,
+        "lines": 171,
+        "syntax": "通过",
+        "syntax_error": null,
+        "imports": [
+          "machine",
+          "picozero",
+          "random",
+          "servo",
+          "time"
+        ],
+        "pins": [
+          {
+            "name": "enable",
+            "gpio": 6,
+            "direction": "IN",
+            "pull": "PULL_UP"
+          },
+          {
+            "name": "mode",
+            "gpio": 1,
+            "direction": "IN",
+            "pull": "PULL_UP"
+          },
+          {
+            "name": "SDA",
+            "gpio": 16,
+            "direction": "IN",
+            "pull": null
+          },
+          {
+            "name": "SCL",
+            "gpio": 17,
+            "direction": "IN",
+            "pull": null
+          }
+        ],
+        "servos": [
+          {
+            "name": "LR",
+            "gpio": 8,
+            "limits": null
+          },
+          {
+            "name": "UD",
+            "gpio": 9,
+            "limits": null
+          },
+          {
+            "name": "TL",
+            "gpio": 13,
+            "limits": null
+          },
+          {
+            "name": "BL",
+            "gpio": 12,
+            "limits": null
+          },
+          {
+            "name": "TR",
+            "gpio": 11,
+            "limits": null
+          },
+          {
+            "name": "BR",
+            "gpio": 10,
+            "limits": null
+          }
+        ],
+        "commands": []
+      },
+      {
+        "file": "HeadControlUI.py",
+        "bytes": 4191,
+        "lines": 129,
+        "syntax": "通过",
+        "syntax_error": null,
+        "imports": [
+          "PySide6.QtGui",
+          "PySide6.QtWidgets",
+          "serial",
+          "time"
+        ],
+        "pins": [],
+        "servos": [],
+        "commands": [
+          "brows_angry",
+          "brows_down",
+          "brows_happy",
+          "brows_up",
+          "eyes_close",
+          "eyes_move",
+          "eyes_open",
+          "frown",
+          "lips_down",
+          "lips_up",
+          "mouth_closed",
+          "mouth_open",
+          "narrow",
+          "off",
+          "on",
+          "smile",
+          "tongue_down",
+          "tongue_up",
+          "wide"
+        ]
+      },
+      {
+        "file": "Mouth.py",
+        "bytes": 3748,
+        "lines": 132,
+        "syntax": "失败",
+        "syntax_error": {
+          "line": 128,
+          "offset": 4,
+          "message": "expected an indented block after 'for' statement on line 104",
+          "text": "    if (mode.value() == 0):"
+        },
+        "imports": [
+          "machine",
+          "servo",
+          "time"
+        ],
+        "pins": [
+          {
+            "name": "led",
+            "gpio": 25,
+            "direction": "OUT",
+            "pull": null
+          },
+          {
+            "name": "mode",
+            "gpio": 28,
+            "direction": "IN",
+            "pull": "PULL_UP"
+          }
+        ],
+        "servos": [
+          {
+            "name": "JL",
+            "gpio": 4,
+            "limits": [
+              90.0,
+              50.0
+            ]
+          },
+          {
+            "name": "JR",
+            "gpio": 5,
+            "limits": [
+              90.0,
+              130.0
+            ]
+          },
+          {
+            "name": "LUL",
+            "gpio": 6,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "LUR",
+            "gpio": 7,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "LLL",
+            "gpio": 8,
+            "limits": [
+              10.0,
+              170.0
+            ]
+          },
+          {
+            "name": "LLR",
+            "gpio": 9,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "CUL",
+            "gpio": 10,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "CUR",
+            "gpio": 11,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "CLL",
+            "gpio": 12,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "CLR",
+            "gpio": 13,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "TON",
+            "gpio": 14,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "EXA",
+            "gpio": 15,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          }
+        ],
+        "commands": []
+      },
+      {
+        "file": "MouthMaster.py",
+        "bytes": 4615,
+        "lines": 168,
+        "syntax": "通过",
+        "syntax_error": null,
+        "imports": [
+          "machine",
+          "servo",
+          "sys",
+          "time"
+        ],
+        "pins": [
+          {
+            "name": "led",
+            "gpio": 25,
+            "direction": "OUT",
+            "pull": null
+          },
+          {
+            "name": "mode",
+            "gpio": 28,
+            "direction": "IN",
+            "pull": "PULL_UP"
+          },
+          {
+            "name": "SDA",
+            "gpio": 16,
+            "direction": "OUT",
+            "pull": null
+          },
+          {
+            "name": "SCL",
+            "gpio": 17,
+            "direction": "OUT",
+            "pull": null
+          },
+          {
+            "name": "BSDA",
+            "gpio": 18,
+            "direction": "OUT",
+            "pull": null
+          },
+          {
+            "name": "BSCL",
+            "gpio": 19,
+            "direction": "OUT",
+            "pull": null
+          }
+        ],
+        "servos": [
+          {
+            "name": "JL",
+            "gpio": 4,
+            "limits": [
+              90.0,
+              50.0
+            ]
+          },
+          {
+            "name": "JR",
+            "gpio": 5,
+            "limits": [
+              90.0,
+              130.0
+            ]
+          },
+          {
+            "name": "LUL",
+            "gpio": 6,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "LUR",
+            "gpio": 7,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "LLL",
+            "gpio": 8,
+            "limits": [
+              10.0,
+              170.0
+            ]
+          },
+          {
+            "name": "LLR",
+            "gpio": 9,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "CUL",
+            "gpio": 10,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "CUR",
+            "gpio": 11,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "CLL",
+            "gpio": 12,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "CLR",
+            "gpio": 13,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "TON",
+            "gpio": 14,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          },
+          {
+            "name": "EXA",
+            "gpio": 15,
+            "limits": [
+              80.0,
+              100.0
+            ]
+          }
+        ],
+        "commands": [
+          "brows_angry",
+          "brows_down",
+          "brows_happy",
+          "brows_up",
+          "eyes_close",
+          "eyes_move",
+          "eyes_open",
+          "frown",
+          "lips_down",
+          "lips_up",
+          "mouth_closed",
+          "mouth_open",
+          "narrow",
+          "off",
+          "on",
+          "smile",
+          "tongue_down",
+          "tongue_up",
+          "wide"
+        ]
+      }
+    ],
+    "command_vocabulary": [
+      "brows_angry",
+      "brows_down",
+      "brows_happy",
+      "brows_up",
+      "eyes_close",
+      "eyes_move",
+      "eyes_open",
+      "frown",
+      "lips_down",
+      "lips_up",
+      "mouth_closed",
+      "mouth_open",
+      "narrow",
+      "off",
+      "on",
+      "smile",
+      "tongue_down",
+      "tongue_up",
+      "wide"
+    ]
+  },
+  "electronics": [
+    {
+      "file": "ProDoc_Eyes_Brow_Neck_2025-04-16.epro",
+      "package_entries": 48,
+      "title": "ProDoc_Eyes/Brow/Neck_2025-04-16",
+      "editor_version": "2.2.37.7",
+      "board_names": [
+        "Eyes/Brow/Neck"
+      ],
+      "pcb_names": [
+        "Eye/Brow/Neck"
+      ],
+      "schematic_file": "SHEET/603bc24bccc24de68a8d684c85fec1b1/1.esch",
+      "schematic": {
+        "record_counts": {
+          "DOCTYPE": 1,
+          "HEAD": 1,
+          "COMPONENT": 54,
+          "FONTSTYLE": 16,
+          "ATTR": 382,
+          "OBJ": 1,
+          "LINESTYLE": 1,
+          "WIRE": 43
+        },
+        "attribute_keys": [
+          "@Board Name",
+          "@Create Date",
+          "@Create Time",
+          "@Page Count",
+          "@Page Name",
+          "@Page No",
+          "@Project Name",
+          "@Schematic Name",
+          "@Update Date",
+          "@Update Time",
+          "Add into BOM",
+          "Blade Width",
+          "Border",
+          "Channel ID",
+          "Color",
+          "Company",
+          "Convert to PCB",
+          "Description",
+          "Designator",
+          "Device",
+          "Drawn",
+          "Footprint",
+          "Group ID",
+          "Height",
+          "NET",
+          "Name",
+          "Page Size",
+          "Region Start",
+          "Relevance",
+          "Reuse Block",
+          "Reviewed",
+          "Symbol",
+          "Title Block",
+          "Title Block Position",
+          "Unique ID",
+          "Version",
+          "Width",
+          "X Region Count",
+          "Y Region Count"
+        ],
+        "components": [
+          {
+            "id": "e1390",
+            "designator": null,
+            "name": "5V",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1745",
+            "designator": null,
+            "name": "5V",
+            "device_id": "57ef9520fd134b91bb80a59f5f3f66ff",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1883",
+            "designator": null,
+            "name": "5V",
+            "device_id": "57ef9520fd134b91bb80a59f5f3f66ff",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e367",
+            "designator": null,
+            "name": "GND",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e501",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1079",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1323",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1337",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1351",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1365",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1858",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1977",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e2037",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e2064",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e2078",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e2144",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e2291",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e662",
+            "designator": null,
+            "name": "GP10",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1261",
+            "designator": null,
+            "name": "GP10",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e672",
+            "designator": null,
+            "name": "GP11",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1274",
+            "designator": null,
+            "name": "GP11",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e770",
+            "designator": null,
+            "name": "GP12",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1287",
+            "designator": null,
+            "name": "GP12",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e682",
+            "designator": null,
+            "name": "GP13",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1300",
+            "designator": null,
+            "name": "GP13",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e692",
+            "designator": null,
+            "name": "GP8",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1235",
+            "designator": null,
+            "name": "GP8",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e702",
+            "designator": null,
+            "name": "GP9",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1248",
+            "designator": null,
+            "name": "GP9",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e380",
+            "designator": null,
+            "name": "VIN",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e478",
+            "designator": null,
+            "name": "VIN",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1583",
+            "designator": null,
+            "name": "VIN",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e2302",
+            "designator": "12VLED",
+            "name": null,
+            "device_id": "180ca0daee26447182adb72611de8058",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e2155",
+            "designator": "5VLED",
+            "name": null,
+            "device_id": "180ca0daee26447182adb72611de8058",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e403",
+            "designator": "C10",
+            "name": null,
+            "device_id": "09273ec4948c4324908483fc160bc153",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1654",
+            "designator": "C11",
+            "name": "12V Select",
+            "device_id": "87b55f09cf674841b5c9c87d9796c207",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1678",
+            "designator": "C12",
+            "name": "5V Select",
+            "device_id": "87b55f09cf674841b5c9c87d9796c207",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1906",
+            "designator": "C13",
+            "name": null,
+            "device_id": "ac7eb54b387c4b8ead970642b5b3bfb3",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e2002",
+            "designator": "C14",
+            "name": null,
+            "device_id": "fb597dbffcc1490d958086ceb5b45cab",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e883",
+            "designator": "CN1",
+            "name": null,
+            "device_id": "c3caa824aa7c47b5ae05da77ac158b4c",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e945",
+            "designator": "CN2",
+            "name": null,
+            "device_id": "c3caa824aa7c47b5ae05da77ac158b4c",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e442",
+            "designator": "D2",
+            "name": null,
+            "device_id": "4f2c529997e04b48be7255d89a400ebf",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e62",
+            "designator": "H1",
+            "name": null,
+            "device_id": "c1caae14c5a74034a3890b87df71c299",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e163",
+            "designator": "H2",
+            "name": null,
+            "device_id": "c1caae14c5a74034a3890b87df71c299",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1101",
+            "designator": "H3",
+            "name": null,
+            "device_id": "0e51fac30d114bcab7b794bf9638a6db",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e526",
+            "designator": "J1",
+            "name": null,
+            "device_id": "cc1e1467884e48eab1547fd86e29803a",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e712",
+            "designator": "J2",
+            "name": null,
+            "device_id": "cc1e1467884e48eab1547fd86e29803a",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e604",
+            "designator": "J3",
+            "name": null,
+            "device_id": "cc1e1467884e48eab1547fd86e29803a",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e2199",
+            "designator": "R1",
+            "name": null,
+            "device_id": "6c628c785720478f885fe5cb9e4547a0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e2254",
+            "designator": "R2",
+            "name": null,
+            "device_id": "6c628c785720478f885fe5cb9e4547a0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e833",
+            "designator": "SW1",
+            "name": null,
+            "device_id": "28cd9b08cd1a4db2a37614126cf82631",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e267",
+            "designator": "U1",
+            "name": null,
+            "device_id": "ee0f651696d94a019b42ce736ab84cb6",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1768",
+            "designator": "U2",
+            "name": "12V > 5V",
+            "device_id": "58c8d797bbd94812befa327ad52d118d",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          }
+        ]
+      },
+      "bom_components": [
+        {
+          "designator": "12VLED",
+          "device_title": "XL-1608UBC-04",
+          "manufacturer_part": "XL-1608UBC-04",
+          "manufacturer": "XINGLIGHT(成兴光)",
+          "supplier_part": "C965807",
+          "value": null,
+          "footprint_id": "472dba9529c3403eb011ee1e32220cd4",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "5VLED",
+          "device_title": "XL-1608UBC-04",
+          "manufacturer_part": "XL-1608UBC-04",
+          "manufacturer": "XINGLIGHT(成兴光)",
+          "supplier_part": "C965807",
+          "value": null,
+          "footprint_id": "472dba9529c3403eb011ee1e32220cd4",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "C10",
+          "device_title": "RVT220UF16V67RV0015",
+          "manufacturer_part": "RVT220UF16V67RV0015",
+          "manufacturer": "KNSCHA(科尼盛)",
+          "supplier_part": "C2887273",
+          "value": "220uF",
+          "footprint_id": "5357f5bb5c97499f9ea0865c89f7e4a8",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "C11",
+          "device_title": "CAP_0805",
+          "manufacturer_part": null,
+          "manufacturer": null,
+          "supplier_part": null,
+          "value": "100nF",
+          "footprint_id": "68016392ad9f41e2aa47edfb203de793",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "C12",
+          "device_title": "CAP_0805",
+          "manufacturer_part": null,
+          "manufacturer": null,
+          "supplier_part": null,
+          "value": "100nF",
+          "footprint_id": "68016392ad9f41e2aa47edfb203de793",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "C13",
+          "device_title": "T491B334K050AT",
+          "manufacturer_part": "T491B334K050AT",
+          "manufacturer": "KEMET(基美)",
+          "supplier_part": "C600509",
+          "value": "330nF",
+          "footprint_id": "fd11740097ae486fa74b2440c8303bab",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "C14",
+          "device_title": "TAJA104K035RNJ",
+          "manufacturer_part": "TAJA104K035RNJ",
+          "manufacturer": "Kyocera AVX",
+          "supplier_part": "C7173",
+          "value": "100nF",
+          "footprint_id": "b94490ae2fa4449383c791a4db53c4ad",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "CN1",
+          "device_title": "HC-1.0-4PWT",
+          "manufacturer_part": "HC-1.0-4PWT",
+          "manufacturer": "HCTL(华灿天禄)",
+          "supplier_part": "C2845363",
+          "value": null,
+          "footprint_id": "c27c9c89387b4c5b8be30122dc803069",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "CN2",
+          "device_title": "HC-1.0-4PWT",
+          "manufacturer_part": "HC-1.0-4PWT",
+          "manufacturer": "HCTL(华灿天禄)",
+          "supplier_part": "C2845363",
+          "value": null,
+          "footprint_id": "c27c9c89387b4c5b8be30122dc803069",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "D2",
+          "device_title": "SS34_C8678",
+          "manufacturer_part": "SS34",
+          "manufacturer": "MDD(辰达半导体)",
+          "supplier_part": "C8678",
+          "value": null,
+          "footprint_id": "f391ec3c386c468392c12a0f7437eead",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "H1",
+          "device_title": "X6511WV-20H-C60D30",
+          "manufacturer_part": "X6511WV-20H-C60D30",
+          "manufacturer": "XKB Connection(中国星坤)",
+          "supplier_part": "C725952",
+          "value": null,
+          "footprint_id": "1850b41e10bc4eb991ec402db8bf55b3",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "H2",
+          "device_title": "X6511WV-20H-C60D30",
+          "manufacturer_part": "X6511WV-20H-C60D30",
+          "manufacturer": "XKB Connection(中国星坤)",
+          "supplier_part": "C725952",
+          "value": null,
+          "footprint_id": "1850b41e10bc4eb991ec402db8bf55b3",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "H3",
+          "device_title": "SB2P-HVQ-CA(LF)(SN)",
+          "manufacturer_part": "SB2P-HVQ-CA(LF)(SN)",
+          "manufacturer": "JST",
+          "supplier_part": "C157909",
+          "value": null,
+          "footprint_id": "82a4cd2054064599a9c52c967c597032",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "J1",
+          "device_title": "HX PZ2.54-2x3P ZZ",
+          "manufacturer_part": "HX PZ2.54-2x3P ZZ",
+          "manufacturer": "hanxia(韩下)",
+          "supplier_part": "C32713276",
+          "value": null,
+          "footprint_id": "42e35800df454a35b21685b46e032eab",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "J2",
+          "device_title": "HX PZ2.54-2x3P ZZ",
+          "manufacturer_part": "HX PZ2.54-2x3P ZZ",
+          "manufacturer": "hanxia(韩下)",
+          "supplier_part": "C32713276",
+          "value": null,
+          "footprint_id": "42e35800df454a35b21685b46e032eab",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "J3",
+          "device_title": "HX PZ2.54-2x3P ZZ",
+          "manufacturer_part": "HX PZ2.54-2x3P ZZ",
+          "manufacturer": "hanxia(韩下)",
+          "supplier_part": "C32713276",
+          "value": null,
+          "footprint_id": "42e35800df454a35b21685b46e032eab",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "R1",
+          "device_title": "1206W4F910JT5E",
+          "manufacturer_part": "1206W4F910JT5E",
+          "manufacturer": "UNI-ROYAL(厚声)",
+          "supplier_part": "C25346",
+          "value": "91Ω",
+          "footprint_id": "16a75fbeffa74a19a12488fac67d0443",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "R2",
+          "device_title": "1206W4F910JT5E",
+          "manufacturer_part": "1206W4F910JT5E",
+          "manufacturer": "UNI-ROYAL(厚声)",
+          "supplier_part": "C25346",
+          "value": "91Ω",
+          "footprint_id": "16a75fbeffa74a19a12488fac67d0443",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "SW1",
+          "device_title": "SS-12D02-VG4_C136719",
+          "manufacturer_part": "SS-12D02-VG4",
+          "manufacturer": "韩国韩荣",
+          "supplier_part": "C136719",
+          "value": null,
+          "footprint_id": "2d2df54aed014962800ff2421a76bfd1",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "U1",
+          "device_title": "S2B-XH-A-BK(LF)(SN)",
+          "manufacturer_part": "S2B-XH-A-BK(LF)(SN)",
+          "manufacturer": "JST",
+          "supplier_part": "C493111",
+          "value": null,
+          "footprint_id": "73707dc483344cec8683741c627952ab",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "U2",
+          "device_title": "L78M05CDT-TR",
+          "manufacturer_part": "L78M05CDT-TR",
+          "manufacturer": "ST(意法半导体)",
+          "supplier_part": "C55509",
+          "value": null,
+          "footprint_id": "ba5a2748439f4d628268405d872f7844",
+          "add_into_bom": "yes"
+        }
+      ],
+      "designator_count": 21,
+      "symbol_count": 20,
+      "footprint_count": 14,
+      "device_count": 18
+    },
+    {
+      "file": "ProDoc_Mouth Board_2025-04-16.epro",
+      "package_entries": 42,
+      "title": "ProDoc_Mouth Board_2025-04-16",
+      "editor_version": "2.2.37.7",
+      "board_names": [
+        "Mouth Board"
+      ],
+      "pcb_names": [
+        "Mouth Board"
+      ],
+      "schematic_file": "SHEET/e1fe15ef87904a09a06ebd1420ae7607/1.esch",
+      "schematic": {
+        "record_counts": {
+          "DOCTYPE": 1,
+          "HEAD": 1,
+          "COMPONENT": 69,
+          "FONTSTYLE": 17,
+          "ATTR": 516,
+          "TEXT": 4,
+          "LINESTYLE": 1,
+          "WIRE": 70,
+          "OBJ": 1
+        },
+        "attribute_keys": [
+          "@Board Name",
+          "@Create Date",
+          "@Create Time",
+          "@Page Count",
+          "@Page Name",
+          "@Page No",
+          "@Project Name",
+          "@Schematic Name",
+          "@Update Date",
+          "@Update Time",
+          "Blade Width",
+          "Border",
+          "Channel ID",
+          "Color",
+          "Company",
+          "Description",
+          "Designator",
+          "Device",
+          "Drawn",
+          "Footprint",
+          "Global Net Name",
+          "Group ID",
+          "Height",
+          "NET",
+          "Name",
+          "Page Size",
+          "Region Start",
+          "Relevance",
+          "Reuse Block",
+          "Reviewed",
+          "Symbol",
+          "Title Block",
+          "Title Block Position",
+          "Unique ID",
+          "Version",
+          "Width",
+          "X Region Count",
+          "Y Region Count",
+          "_NETLABEL_"
+        ],
+        "components": [
+          {
+            "id": "e4034",
+            "designator": null,
+            "name": "5VREG",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4064",
+            "designator": null,
+            "name": "5VREG",
+            "device_id": "57ef9520fd134b91bb80a59f5f3f66ff",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e3247",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e3261",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4624",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4636",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4648",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4660",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4672",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4684",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4696",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4957",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4971",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e5211",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e5225",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e6219",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e6478",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e6492",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e7529",
+            "designator": null,
+            "name": "GND",
+            "device_id": "7a08b5c17b434b0cbf31528f9b368736",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4407",
+            "designator": null,
+            "name": "NET10",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4554",
+            "designator": null,
+            "name": "NET10",
+            "device_id": "57ef9520fd134b91bb80a59f5f3f66ff",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4418",
+            "designator": null,
+            "name": "NET11",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4565",
+            "designator": null,
+            "name": "NET11",
+            "device_id": "57ef9520fd134b91bb80a59f5f3f66ff",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4429",
+            "designator": null,
+            "name": "NET12",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4577",
+            "designator": null,
+            "name": "NET12",
+            "device_id": "57ef9520fd134b91bb80a59f5f3f66ff",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4440",
+            "designator": null,
+            "name": "NET13",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4589",
+            "designator": null,
+            "name": "NET13",
+            "device_id": "57ef9520fd134b91bb80a59f5f3f66ff",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4451",
+            "designator": null,
+            "name": "NET14",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4600",
+            "designator": null,
+            "name": "NET14",
+            "device_id": "57ef9520fd134b91bb80a59f5f3f66ff",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4330",
+            "designator": null,
+            "name": "NET3",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4476",
+            "designator": null,
+            "name": "NET3",
+            "device_id": "57ef9520fd134b91bb80a59f5f3f66ff",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4341",
+            "designator": null,
+            "name": "NET4",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4487",
+            "designator": null,
+            "name": "NET4",
+            "device_id": "57ef9520fd134b91bb80a59f5f3f66ff",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4352",
+            "designator": null,
+            "name": "NET5",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4498",
+            "designator": null,
+            "name": "NET5",
+            "device_id": "57ef9520fd134b91bb80a59f5f3f66ff",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4363",
+            "designator": null,
+            "name": "NET6",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4510",
+            "designator": null,
+            "name": "NET6",
+            "device_id": "57ef9520fd134b91bb80a59f5f3f66ff",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4374",
+            "designator": null,
+            "name": "NET7",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4521",
+            "designator": null,
+            "name": "NET7",
+            "device_id": "57ef9520fd134b91bb80a59f5f3f66ff",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4385",
+            "designator": null,
+            "name": "NET8",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4532",
+            "designator": null,
+            "name": "NET8",
+            "device_id": "57ef9520fd134b91bb80a59f5f3f66ff",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4396",
+            "designator": null,
+            "name": "NET9",
+            "device_id": "9602ea4154ae48a9a65a6a3e643728d0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4543",
+            "designator": null,
+            "name": "NET9",
+            "device_id": "57ef9520fd134b91bb80a59f5f3f66ff",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e397",
+            "designator": "C1",
+            "name": null,
+            "device_id": "96a29bbeb36d451c949a37bc0e7a4a1a",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e950",
+            "designator": "C2",
+            "name": null,
+            "device_id": "0e7ccf5950204733986d1ee23f4ddc99",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1028",
+            "designator": "C3",
+            "name": null,
+            "device_id": "0e7ccf5950204733986d1ee23f4ddc99",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1106",
+            "designator": "C5",
+            "name": null,
+            "device_id": "0e7ccf5950204733986d1ee23f4ddc99",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e1184",
+            "designator": "C7",
+            "name": null,
+            "device_id": "0e7ccf5950204733986d1ee23f4ddc99",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e2050",
+            "designator": "C8",
+            "name": null,
+            "device_id": "0e7ccf5950204733986d1ee23f4ddc99",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e2779",
+            "designator": "CN1",
+            "name": null,
+            "device_id": "c3caa824aa7c47b5ae05da77ac158b4c",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e4997",
+            "designator": "CN2",
+            "name": null,
+            "device_id": "c3caa824aa7c47b5ae05da77ac158b4c",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e173",
+            "designator": "D1",
+            "name": null,
+            "device_id": "8ccc71bb718d4030a84f92ebff6ee157",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e3981",
+            "designator": "D2",
+            "name": null,
+            "device_id": "8ccc71bb718d4030a84f92ebff6ee157",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e5059",
+            "designator": "H1",
+            "name": null,
+            "device_id": "0e51fac30d114bcab7b794bf9638a6db",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e8575",
+            "designator": "H3",
+            "name": null,
+            "device_id": "0e51fac30d114bcab7b794bf9638a6db",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e7439",
+            "designator": "LED1",
+            "name": null,
+            "device_id": "180ca0daee26447182adb72611de8058",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e7554",
+            "designator": "R1",
+            "name": null,
+            "device_id": "6c628c785720478f885fe5cb9e4547a0",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e6348",
+            "designator": "SW1",
+            "name": null,
+            "device_id": "28cd9b08cd1a4db2a37614126cf82631",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e61",
+            "designator": "U1",
+            "name": null,
+            "device_id": "cd928694107c4f46a92977d6de25e67a",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e3061",
+            "designator": "U10",
+            "name": null,
+            "device_id": "a5dc7c6ed2234aef938d0107e6013d0d",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e254",
+            "designator": "U2",
+            "name": null,
+            "device_id": "0975a20e96e64467855e723e1506fb3f",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e481",
+            "designator": "U3",
+            "name": null,
+            "device_id": "952bb5d57d3342eabcc2503fad98920c",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e600",
+            "designator": "U4",
+            "name": null,
+            "device_id": "952bb5d57d3342eabcc2503fad98920c",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e658",
+            "designator": "U5",
+            "name": null,
+            "device_id": "952bb5d57d3342eabcc2503fad98920c",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e775",
+            "designator": "U6",
+            "name": null,
+            "device_id": "952bb5d57d3342eabcc2503fad98920c",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e717",
+            "designator": "U7",
+            "name": null,
+            "device_id": "952bb5d57d3342eabcc2503fad98920c",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e892",
+            "designator": "U8",
+            "name": null,
+            "device_id": "952bb5d57d3342eabcc2503fad98920c",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          },
+          {
+            "id": "e2905",
+            "designator": "U9",
+            "name": null,
+            "device_id": "a5dc7c6ed2234aef938d0107e6013d0d",
+            "value": null,
+            "manufacturer": null,
+            "supplier_part": null,
+            "footprint": null
+          }
+        ]
+      },
+      "bom_components": [
+        {
+          "designator": "C1",
+          "device_title": "RVT1C102M1010",
+          "manufacturer_part": "RVT1C102M1010",
+          "manufacturer": "HONOR(荣誉)",
+          "supplier_part": "C3359",
+          "value": "1000uF",
+          "footprint_id": "ce92d0805a784040b22a15bf72481c07",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "C2",
+          "device_title": "RVT1A221M0605_C72494",
+          "manufacturer_part": "RVT1A221M0605",
+          "manufacturer": "ROQANG(容强)",
+          "supplier_part": "C72494",
+          "value": "220uF",
+          "footprint_id": "5357f5bb5c97499f9ea0865c89f7e4a8",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "C3",
+          "device_title": "RVT1A221M0605_C72494",
+          "manufacturer_part": "RVT1A221M0605",
+          "manufacturer": "ROQANG(容强)",
+          "supplier_part": "C72494",
+          "value": "220uF",
+          "footprint_id": "5357f5bb5c97499f9ea0865c89f7e4a8",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "C5",
+          "device_title": "RVT1A221M0605_C72494",
+          "manufacturer_part": "RVT1A221M0605",
+          "manufacturer": "ROQANG(容强)",
+          "supplier_part": "C72494",
+          "value": "220uF",
+          "footprint_id": "5357f5bb5c97499f9ea0865c89f7e4a8",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "C7",
+          "device_title": "RVT1A221M0605_C72494",
+          "manufacturer_part": "RVT1A221M0605",
+          "manufacturer": "ROQANG(容强)",
+          "supplier_part": "C72494",
+          "value": "220uF",
+          "footprint_id": "5357f5bb5c97499f9ea0865c89f7e4a8",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "C8",
+          "device_title": "RVT1A221M0605_C72494",
+          "manufacturer_part": "RVT1A221M0605",
+          "manufacturer": "ROQANG(容强)",
+          "supplier_part": "C72494",
+          "value": "220uF",
+          "footprint_id": "5357f5bb5c97499f9ea0865c89f7e4a8",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "CN1",
+          "device_title": "HC-1.0-4PWT",
+          "manufacturer_part": "HC-1.0-4PWT",
+          "manufacturer": "HCTL(华灿天禄)",
+          "supplier_part": "C2845363",
+          "value": null,
+          "footprint_id": "c27c9c89387b4c5b8be30122dc803069",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "CN2",
+          "device_title": "HC-1.0-4PWT",
+          "manufacturer_part": "HC-1.0-4PWT",
+          "manufacturer": "HCTL(华灿天禄)",
+          "supplier_part": "C2845363",
+          "value": null,
+          "footprint_id": "c27c9c89387b4c5b8be30122dc803069",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "D1",
+          "device_title": "SS1045-SMB",
+          "manufacturer_part": "SS1045-SMB",
+          "manufacturer": "GOODWORK(固得沃克)",
+          "supplier_part": "C2903947",
+          "value": null,
+          "footprint_id": "455ec1d9035e4dad9955e826b69690a2",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "D2",
+          "device_title": "SS1045-SMB",
+          "manufacturer_part": "SS1045-SMB",
+          "manufacturer": "GOODWORK(固得沃克)",
+          "supplier_part": "C2903947",
+          "value": null,
+          "footprint_id": "455ec1d9035e4dad9955e826b69690a2",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "H1",
+          "device_title": "SB2P-HVQ-CA(LF)(SN)",
+          "manufacturer_part": "SB2P-HVQ-CA(LF)(SN)",
+          "manufacturer": "JST",
+          "supplier_part": "C157909",
+          "value": null,
+          "footprint_id": "82a4cd2054064599a9c52c967c597032",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "H3",
+          "device_title": "SB2P-HVQ-CA(LF)(SN)",
+          "manufacturer_part": "SB2P-HVQ-CA(LF)(SN)",
+          "manufacturer": "JST",
+          "supplier_part": "C157909",
+          "value": null,
+          "footprint_id": "82a4cd2054064599a9c52c967c597032",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "LED1",
+          "device_title": "XL-1608UBC-04",
+          "manufacturer_part": "XL-1608UBC-04",
+          "manufacturer": "XINGLIGHT(成兴光)",
+          "supplier_part": "C965807",
+          "value": null,
+          "footprint_id": "472dba9529c3403eb011ee1e32220cd4",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "R1",
+          "device_title": "1206W4F910JT5E",
+          "manufacturer_part": "1206W4F910JT5E",
+          "manufacturer": "UNI-ROYAL(厚声)",
+          "supplier_part": "C25346",
+          "value": "91Ω",
+          "footprint_id": "16a75fbeffa74a19a12488fac67d0443",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "SW1",
+          "device_title": "SS-12D02-VG4_C136719",
+          "manufacturer_part": "SS-12D02-VG4",
+          "manufacturer": "韩国韩荣",
+          "supplier_part": "C136719",
+          "value": null,
+          "footprint_id": "2d2df54aed014962800ff2421a76bfd1",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "U1",
+          "device_title": "XT60PW-F",
+          "manufacturer_part": "XT60PW-F",
+          "manufacturer": "AMASS(艾迈斯)",
+          "supplier_part": "C428722",
+          "value": null,
+          "footprint_id": "0ce2ba92b0a24a68a8034dc383658b36",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "U10",
+          "device_title": "2.54-2*20",
+          "manufacturer_part": "2.54-2*20",
+          "manufacturer": "ZHOURI(洲日)",
+          "supplier_part": "C2977589",
+          "value": null,
+          "footprint_id": "0dfa4d20ca474cca9a98b338ade90604",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "U2",
+          "device_title": "AMS1117-5.0_C18212701",
+          "manufacturer_part": "AMS1117-5.0",
+          "manufacturer": "TECH PUBLIC(台舟)",
+          "supplier_part": "C18212701",
+          "value": null,
+          "footprint_id": "974584474a9948c2a3f9879450e6d5a0",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "U3",
+          "device_title": "ZX-PZ2.54-2-3PZZ",
+          "manufacturer_part": "ZX-PZ2.54-2-3PZZ",
+          "manufacturer": "Megastar(兆星)",
+          "supplier_part": "C7501274",
+          "value": null,
+          "footprint_id": "119b2d771772476d8fd7de1d7fd6b6e6",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "U4",
+          "device_title": "ZX-PZ2.54-2-3PZZ",
+          "manufacturer_part": "ZX-PZ2.54-2-3PZZ",
+          "manufacturer": "Megastar(兆星)",
+          "supplier_part": "C7501274",
+          "value": null,
+          "footprint_id": "119b2d771772476d8fd7de1d7fd6b6e6",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "U5",
+          "device_title": "ZX-PZ2.54-2-3PZZ",
+          "manufacturer_part": "ZX-PZ2.54-2-3PZZ",
+          "manufacturer": "Megastar(兆星)",
+          "supplier_part": "C7501274",
+          "value": null,
+          "footprint_id": "119b2d771772476d8fd7de1d7fd6b6e6",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "U6",
+          "device_title": "ZX-PZ2.54-2-3PZZ",
+          "manufacturer_part": "ZX-PZ2.54-2-3PZZ",
+          "manufacturer": "Megastar(兆星)",
+          "supplier_part": "C7501274",
+          "value": null,
+          "footprint_id": "119b2d771772476d8fd7de1d7fd6b6e6",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "U7",
+          "device_title": "ZX-PZ2.54-2-3PZZ",
+          "manufacturer_part": "ZX-PZ2.54-2-3PZZ",
+          "manufacturer": "Megastar(兆星)",
+          "supplier_part": "C7501274",
+          "value": null,
+          "footprint_id": "119b2d771772476d8fd7de1d7fd6b6e6",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "U8",
+          "device_title": "ZX-PZ2.54-2-3PZZ",
+          "manufacturer_part": "ZX-PZ2.54-2-3PZZ",
+          "manufacturer": "Megastar(兆星)",
+          "supplier_part": "C7501274",
+          "value": null,
+          "footprint_id": "119b2d771772476d8fd7de1d7fd6b6e6",
+          "add_into_bom": "yes"
+        },
+        {
+          "designator": "U9",
+          "device_title": "2.54-2*20",
+          "manufacturer_part": "2.54-2*20",
+          "manufacturer": "ZHOURI(洲日)",
+          "supplier_part": "C2977589",
+          "value": null,
+          "footprint_id": "0dfa4d20ca474cca9a98b338ade90604",
+          "add_into_bom": "yes"
+        }
+      ],
+      "designator_count": 25,
+      "symbol_count": 16,
+      "footprint_count": 12,
+      "device_count": 16
+    }
+  ],
+  "mechanical": {
+    "stl": {
+      "format": "binary STL",
+      "header_ascii": "",
+      "triangles": 1719480,
+      "file_bytes": 85974084,
+      "expected_bytes": 85974084,
+      "size_consistent": true,
+      "bounds_min": [
+        3.100039005279541,
+        -611.2998657226562,
+        -2.9599261779367225e-06
+      ],
+      "bounds_max": [
+        819.2100830078125,
+        246.30604553222656,
+        179.5804443359375
+      ],
+      "dimensions": [
+        816.110044002533,
+        857.6059112548828,
+        179.58044729586368
+      ],
+      "units": "STL 本身不记录单位；结合 3MF 项目推定为 mm"
+    },
+    "obj": {
+      "named_groups": 15514,
+      "vertices": 1087182,
+      "normals": 1157032,
+      "material_uses": 138,
+      "faces": 2000678,
+      "sample_group_names": [
+        "SkullFrame",
+        "mesh0",
+        "mesh1",
+        "mesh2",
+        "mesh3",
+        "mesh4",
+        "mesh5",
+        "mesh6",
+        "mesh7",
+        "mesh8",
+        "mesh9",
+        "mesh10",
+        "mesh11",
+        "mesh12",
+        "mesh13",
+        "mesh14",
+        "mesh15",
+        "mesh16",
+        "mesh17",
+        "mesh18",
+        "mesh19",
+        "mesh20",
+        "mesh21",
+        "mesh22",
+        "mesh23",
+        "mesh24",
+        "mesh25",
+        "mesh26",
+        "mesh27",
+        "mesh28"
+      ],
+      "bounds_min": [
+        -0.0871172,
+        -0.0966502,
+        -0.106168
+      ],
+      "bounds_max": [
+        0.0871172,
+        0.115176,
+        0.134456
+      ],
+      "dimensions": [
+        0.1742344,
+        0.21182620000000002,
+        0.240624
+      ],
+      "units": "OBJ 本身不强制记录单位；来源标头显示由 Onshape 生成"
+    },
+    "three_mf": {
+      "package_entries": 101,
+      "application": "BambuStudio-01.10.01.50",
+      "creation_date": "2025-04-16",
+      "modification_date": "2025-04-16",
+      "plate_thumbnail_count": 8,
+      "plate_thumbnail_names": [
+        "Metadata/plate_1.png",
+        "Metadata/plate_2.png",
+        "Metadata/plate_3.png",
+        "Metadata/plate_4.png",
+        "Metadata/plate_5.png",
+        "Metadata/plate_6.png",
+        "Metadata/plate_7.png",
+        "Metadata/plate_8.png"
+      ],
+      "object_model_files": 52,
+      "model_settings_objects": 52,
+      "model_settings_parts": 84,
+      "model_settings_plates": 8,
+      "object_name_counts": {
+        "SnapEyemech v20": 4,
+        "Part 2": 4,
+        "Part 3": 4,
+        "4xTopLidHorn": 4,
+        "EyeAdaptor": 4,
+        "Base": 4,
+        "Assembly": 3,
+        "2xBottomLidLever": 2,
+        "2xTopLidLever": 2,
+        "MouthAssembly - Part 1 (1)": 2,
+        "LidBR": 2,
+        "LidTR": 2,
+        "EyeCorePivotHolder": 2,
+        "SkullFrame": 1,
+        "Part 8": 1,
+        "Part 12": 1,
+        "Part 4": 1,
+        "Part 9": 1,
+        "Part 11": 1,
+        "VerticalHorn": 1,
+        "VerticalLever": 1,
+        "Part 13": 1,
+        "Part 14": 1,
+        "Tongue - TongueSculpt.stl": 1,
+        "LateralFrame": 1,
+        "CentralServoHorn": 1
+      },
+      "top_level_model_objects": 52,
+      "component_instances": 84,
+      "build_items": 52,
+      "selected_settings": {
+        "printer_model": "Bambu Lab P1S",
+        "printer_variant": "0.4",
+        "nozzle_diameter": [
+          "0.4"
+        ],
+        "layer_height": "0.2",
+        "initial_layer_print_height": "0.2",
+        "sparse_infill_density": "25%",
+        "sparse_infill_pattern": "grid",
+        "wall_loops": "6",
+        "top_shell_layers": "5",
+        "bottom_shell_layers": "3",
+        "enable_support": "1",
+        "support_type": "tree(auto)",
+        "brim_type": "auto_brim",
+        "brim_width": "5",
+        "print_sequence": "by layer",
+        "filament_type": [
+          "PLA",
+          "PLA",
+          "TPU",
+          "PLA",
+          "PLA",
+          "TPU",
+          "PLA",
+          "PLA"
+        ],
+        "filament_vendor": [
+          "eSUN",
+          "Bambu Lab",
+          "Generic",
+          "Bambu Lab",
+          "Bambu Lab",
+          "Generic",
+          "Bambu Lab",
+          "Generic"
+        ],
+        "curr_bed_type": "Textured PEI Plate"
+      },
+      "plate_jsons": {
+        "Metadata/plate_7.json": {
+          "object_count": 30,
+          "object_name_counts": {
+            "EyeCorePivotHolder": 2,
+            "LidBR": 2,
+            "LidTR": 2,
+            "SnapEyemech v20": 4,
+            "LateralFrame": 1,
+            "Base": 4,
+            "2xBottomLidLever": 2,
+            "VerticalLever": 1,
+            "2xTopLidLever": 2,
+            "EyeAdaptor": 4,
+            "VerticalHorn": 1,
+            "CentralServoHorn": 1,
+            "4xTopLidHorn": 4
+          },
+          "bbox_all": [
+            3.10004,
+            3.1001309999999997,
+            255.97853999999998,
+            256.0
+          ]
+        }
+      },
+      "contains_gcode": false
+    }
+  },
+  "inventory": [
+    {
+      "relative_path": "Code/Brows.py",
+      "bytes": 2431,
+      "modified_local": 1744272004.0,
+      "sha256": "B0731AC224EFFD0CF4580FE425A3940F62DCC68A30156E308D1F809630837AA1"
+    },
+    {
+      "relative_path": "Code/eyes.py",
+      "bytes": 6008,
+      "modified_local": 1744272232.0,
+      "sha256": "9140FE5B89CD47FC41D24F8F69E21F0665A5F7BCC5EEF81494CC501AE69515AC"
+    },
+    {
+      "relative_path": "Code/HeadControlUI.py",
+      "bytes": 4191,
+      "modified_local": 1744365400.0,
+      "sha256": "334A6F476EECF82F91575E2064926F5C6C3FC61FBFC5B44BF6F99D70117C0F25"
+    },
+    {
+      "relative_path": "Code/image.png",
+      "bytes": 51717,
+      "modified_local": 1744183280.0,
+      "sha256": "AE2B96C6BA1C42A0CA6337442C4849AF63FAE25AD1AB2C9BAEA167BBC0DF0F2E"
+    },
+    {
+      "relative_path": "Code/Mouth.py",
+      "bytes": 3748,
+      "modified_local": 1744280036.0,
+      "sha256": "A11785A42E4585C4F49DD158F4DBBDB22E79726FD849D9486016E9429A5D9123"
+    },
+    {
+      "relative_path": "Code/MouthMaster.py",
+      "bytes": 4615,
+      "modified_local": 1744281416.0,
+      "sha256": "6F7BCDB6B4E84F6DD77024448130EC3F77082041072E2C2EB9869C6B8E1DF7E4"
+    },
+    {
+      "relative_path": "Electronics (Open in EasyEDA)/ProDoc_Eyes_Brow_Neck_2025-04-16.epro",
+      "bytes": 209045,
+      "modified_local": 1744806294.0,
+      "sha256": "3C0CD312FC0664A62C00DFC3FBDF94B088A8E27CDE07CC8CB3B0BE641DC601C5"
+    },
+    {
+      "relative_path": "Electronics (Open in EasyEDA)/ProDoc_Mouth Board_2025-04-16.epro",
+      "bytes": 229095,
+      "modified_local": 1744806284.0,
+      "sha256": "827551B9634B589241190887E064DC2EBAB207C1F9E5E10E784F09B895C16C67"
+    },
+    {
+      "relative_path": "Printing and Assembly/AllComponents.stl",
+      "bytes": 85974084,
+      "modified_local": 1744805822.0,
+      "sha256": "B669C215F9386F371BCF8F0F460582135BDF5557E58E383F5DE47303293597EC"
+    },
+    {
+      "relative_path": "Printing and Assembly/BambuPrintfile.3mf",
+      "bytes": 23418699,
+      "modified_local": 1744805710.0,
+      "sha256": "B7D3D6BAD0B57A1C8403C3A13C655BBF131B4DFD24D2C6A94DEDDD57AB53C4B2"
+    },
+    {
+      "relative_path": "Printing and Assembly/Reference Assembly (Open with Microsoft 3D Viewer or Blender).obj",
+      "bytes": 171301099,
+      "modified_local": 1744806098.0,
+      "sha256": "E4C478149F43CDA3CD8FD3328C65A5DCF1C9F2E8B88341606CBD1B8E0AEAB3CE"
+    }
+  ]
+}
